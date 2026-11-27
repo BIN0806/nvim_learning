@@ -64,6 +64,11 @@ instruction**. They stay visible when reading the file directly in Neovim and
 when viewing rendered Markdown. Labels occupy their own line and note prose
 is wrapped for reading in an ordinary Neovim window.
 
+For additional guided practice, the companion collection has `teach-topic` and
+`scaffold-exercises`, adapted from Matt Pocock. Ask for a focused lesson or new
+exercise using this course's existing keys and practice layout. Install those
+skills into the checkout where your assistant works. [Skill workflow guide](https://github.com/BIN0806/agent-skills#matt-pocock-workflows).
+
 | Label | What it means |
 | --- | --- |
 | **CHANGED FOR YOUR SETUP** | The note identifies the original behavior, your replacement and why it changed. |
